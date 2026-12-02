@@ -1,0 +1,21 @@
+{
+  "name": "@meeting-ai/meeting-ai",
+  "version": "1.0.0",
+  "description": "Meeting.ai, the Note Taker Agent, takes the notes in every meeting, in person or on Zoom, Google Meet, and Teams. OpenClaw works from what was said on the meeting.",
+  "license": "Apache-2.0",
+  "author": "Meeting.ai <support@meeting.ai> (https://meeting.ai)",
+  "homepage": "https://meeting.ai/en/docs/developers/connect-meeting-ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/meeting-ai/memo-openclaw-plugin.git"
+  },
+  "keywords": [
+    "meetings",
+    "meeting-notes",
+    "transcripts",
+    "notetaker",
+    "action-items",
+    "visual-notes",
+    "mcp"
+  ]
+}

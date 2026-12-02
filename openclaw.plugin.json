@@ -1,0 +1,22 @@
+{
+  "id": "meeting-ai",
+  "name": "Meeting.ai",
+  "version": "1.0.0",
+  "description": "Meeting.ai, the Note Taker Agent, takes the notes in every meeting, in person or on Zoom, Google Meet, and Teams. OpenClaw works from what was said on the meeting.",
+  "categories": [
+    "inbox-collaboration"
+  ],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  },
+  "mcpServers": {
+    "meeting-ai": {
+      "url": "https://mcp.meeting.ai/mcp",
+      "description": "Enable this plugin and connect your Meeting.ai account in OpenClaw.",
+      "auth": "oauth",
+      "transport": "streamable-http"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "meeting-ai": {
+      "url": "https://mcp.meeting.ai/mcp",
+      "description": "Enable this plugin and connect your Meeting.ai account in OpenClaw.",
+      "auth": "oauth",
+      "type": "http"
+    }
+  }
+}
