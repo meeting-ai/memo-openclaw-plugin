@@ -33,6 +33,8 @@ from the OpenClaw Control UI.
 OpenClaw then shows the account as **Connected**. If you do not have a Meeting.ai account
 yet, you can start free at [meeting.ai](https://meeting.ai).
 
+To disconnect later, open **Settings › MCP & CLI** in Meeting.ai.
+
 ### 3. Try it out
 
 Ask OpenClaw:
@@ -46,15 +48,6 @@ Once OpenClaw retrieves your meeting from Meeting.ai, you're connected. You can 
 - Make a task list from the action items of this week's meetings, with the owners.
 - Send the Meeting.ai notetaker to my Google Meet and take notes.
 - Turn the design review into a one-page Visual Note that I can share.
-
-## What it can reach
-
-- Only your Meeting.ai account: the meetings, notes, transcripts, contacts and Drive files in
-  the workspaces that you belong to.
-- OpenClaw acts as you. It cannot do more than your own Meeting.ai account can do in those
-  workspaces.
-- It writes only when you ask it to. You can end the connection at any time in Meeting.ai,
-  under **Settings › MCP & CLI**.
 
 ## Troubleshooting
 
