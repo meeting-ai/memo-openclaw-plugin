@@ -64,6 +64,10 @@ moves any data. Use `workspace_id` for a one-off call. `media_image_gen`, `media
 
 - **Authentication error on a tool call.** The session was revoked or expired. Ask the user to
   sign in again through the agent's reconnect control. Do not retry the tool until they have.
+- **Sign-in fails again after a long time without use.** Meeting.ai removes an app registration
+  that was never approved or was not used for a long time, and OpenClaw can keep the old one.
+  The user runs `openclaw mcp logout meeting-ai` on the machine that runs OpenClaw, then signs
+  in again.
 - **The sign-in never starts.** Report the connection error. Changing a password or buying a
   plan does not fix this.
 - **The browser did not open.** Many agents print the authorization URL. The user can open it
