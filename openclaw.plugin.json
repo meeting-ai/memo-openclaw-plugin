@@ -1,7 +1,7 @@
 {
   "id": "meeting-ai",
   "name": "Meeting.ai",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Start a meeting and search your meeting summaries, transcripts, action items, and visual notes from in-person or on Zoom, Google Meet, and Teams meetings.",
   "categories": [
     "inbox-collaboration"
@@ -14,7 +14,6 @@
   "mcpServers": {
     "meeting-ai": {
       "url": "https://mcp.meeting.ai/mcp",
-      "description": "Enable this plugin and connect your Meeting.ai account in OpenClaw.",
       "auth": "oauth",
       "transport": "streamable-http"
     }

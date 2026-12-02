@@ -1,6 +1,6 @@
 {
   "name": "@meeting-ai/meeting-ai",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Start a meeting and search your meeting summaries, transcripts, action items, and visual notes from in-person or on Zoom, Google Meet, and Teams meetings.",
   "license": "Apache-2.0",
   "author": "Meeting.ai <support@meeting.ai> (https://meeting.ai)",
