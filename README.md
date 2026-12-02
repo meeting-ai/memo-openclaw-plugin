@@ -54,8 +54,8 @@ Once OpenClaw retrieves your meeting from Meeting.ai, you're connected. You can 
 ### Installed, but Meeting.ai tools are unavailable
 
 Check that the plugin is enabled, then open its page in the Control UI and sign in under
-**Accounts**. Installation does not sign you in automatically. Start a new session after you
-sign in.
+**Accounts**. Installation does not sign you in automatically. After you sign in, send your
+message again.
 
 ### A tool says that you are out of Coins
 

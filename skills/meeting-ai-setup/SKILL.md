@@ -34,8 +34,8 @@ If the tool is not available, the plugin is not enabled or the user has not sign
 - **CLI:** `openclaw plugins list` shows the installed plugins. `openclaw plugins enable
   meeting-ai` turns the plugin on.
 
-OpenClaw holds back the Meeting.ai tools until an account is connected. The tools appear in the
-next session after the sign-in.
+OpenClaw holds back the Meeting.ai tools until an account is connected. After the sign-in, the
+tools work from the next message in the same chat.
 
 ## Sign in
 
