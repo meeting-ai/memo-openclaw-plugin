@@ -1,6 +1,6 @@
 # Meeting.ai for OpenClaw
 
-Start meeting and search your meeting summaries, transcript, action items, and visual notes from in-person or on Zoom, Google Meet, and Teams meetings.
+Start a meeting and search your meeting summaries, transcripts, action items, and visual notes from in-person or on Zoom, Google Meet, and Teams meetings.
 
 ## Overview
 
