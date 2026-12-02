@@ -1,18 +1,6 @@
-<p align="center">
-  <a href="https://meeting.ai" target="_blank" rel="noopener noreferrer">
-    <img width="64" src="assets/icon.png" alt="Meeting.ai logo">
-  </a>
-</p>
-<h1 align="center">
-  Meeting.ai for OpenClaw
-</h1>
-<h3 align="center">
-  Bring your meetings into OpenClaw
-</h3>
-<p align="center">
-  Meeting.ai takes the notes in every meeting, in person or on Zoom, Google Meet, and Microsoft Teams.<br/>
-  OpenClaw works from what was said.
-</p>
+# Meeting.ai for OpenClaw
+
+Meeting.ai, the Note Taker Agent, takes the notes in every meeting, in person or on Zoom, Google Meet, and Teams. OpenClaw works from what was said on the meeting.
 
 ## Overview
 
@@ -38,7 +26,7 @@ from the OpenClaw Control UI.
 
 **Installing the plugin is the first step. Connect your account before using Meeting.ai tools.**
 
-1. In the OpenClaw Control UI, open the **Meeting.ai** plugin page.
+1. In the OpenClaw Control UI, open **Customize**, then **Meeting.ai**.
 2. Under **Accounts**, choose **Sign in**.
 3. Sign in to Meeting.ai in your browser and click **Allow access**.
 

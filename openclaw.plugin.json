@@ -1,7 +1,7 @@
 {
   "id": "meeting-ai",
   "name": "Meeting.ai",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Meeting.ai, the Note Taker Agent, takes the notes in every meeting, in person or on Zoom, Google Meet, and Teams. OpenClaw works from what was said on the meeting.",
   "categories": [
     "inbox-collaboration"
