@@ -1,15 +1,24 @@
 # Meeting.ai for OpenClaw
 
-Start a meeting and search your meeting summaries, transcripts, action items, and visual notes from in-person or on Zoom, Google Meet, and Teams meetings.
+Record, read, and share your meeting notes with OpenClaw.
 
-## Overview
+With meeting notes as context, OpenClaw can get things done accurately from what was decided
+in your meetings.
 
-The Meeting.ai plugin connects OpenClaw to your Meeting.ai account. Find what was decided,
-read notes and transcripts, and turn a meeting into a follow-up, a task list, or a plan, from
-any chat where you talk to your agent.
+Connect OpenClaw with your Meeting.ai account to get access to your meeting summaries,
+transcripts, and visual notes, from in-person meetings and from Zoom, Google Meet, and Teams.
 
-The plugin uses [Meeting.ai's hosted MCP server](https://meeting.ai/en/docs/developers/connect-meeting-ai).
-Sign in with your Meeting.ai account to get started. No API key or local server is required.
+Once connected, ask OpenClaw to...
+
+- Brief me before my 3pm sync, find what we decided about pricing in last week's update
+- Send the Meeting.ai notetaker to my Google Meet and take notes
+- Summarize the decisions and action items from my last meeting
+- Create a slide based on our decision from yesterday's project standup meeting
+- Draft the follow-up email for my last client meeting, with decisions, owners and next steps
+- Give me a one-page visual note from yesterday's design review that I can share
+
+OpenClaw can only see the meeting notes that your Meeting.ai account can access. Sending the
+notetaker to an online meeting requires a subscription plan.
 
 ## Quick start
 
@@ -41,13 +50,7 @@ Ask OpenClaw:
 
 > Summarize the decisions and action items from my last meeting.
 
-Once OpenClaw retrieves your meeting from Meeting.ai, you're connected. You can also try:
-
-- Draft the follow-up email for my last client meeting, with decisions, owners and next steps.
-- Before my 3pm sync, find what we decided about pricing in my past meetings.
-- Make a task list from the action items of this week's meetings, with the owners.
-- Send the Meeting.ai notetaker to my Google Meet and take notes.
-- Turn the design review into a one-page Visual Note that I can share.
+Once OpenClaw retrieves your meeting from Meeting.ai, you're connected.
 
 ## Troubleshooting
 

@@ -1,7 +1,7 @@
 {
   "name": "Meeting.ai",
-  "version": "1.0.8",
-  "description": "Start a meeting and search your meeting summaries, transcripts, action items, and visual notes from in-person or on Zoom, Google Meet, and Teams meetings.",
+  "version": "1.0.9",
+  "description": "Record, read, and share your meeting notes with OpenClaw.",
   "author": {
     "name": "Meeting.ai",
     "email": "support@meeting.ai",
