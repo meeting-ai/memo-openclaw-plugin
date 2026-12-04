@@ -1,6 +1,6 @@
 {
   "name": "Meeting.ai",
-  "version": "1.0.10",
+  "version": "1.0.11",
   "description": "Record, read, and share your meeting notes with OpenClaw.",
   "author": {
     "name": "Meeting.ai",
@@ -8,5 +8,6 @@
     "url": "https://meeting.ai"
   },
   "license": "Apache-2.0",
-  "mcpServers": "./.mcp.json"
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills"
 }

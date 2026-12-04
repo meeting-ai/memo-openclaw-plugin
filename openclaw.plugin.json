@@ -1,7 +1,7 @@
 {
   "id": "meeting-ai",
   "name": "Meeting.ai",
-  "version": "1.0.10",
+  "version": "1.0.11",
   "description": "Record, read, and share your meeting notes with OpenClaw.",
   "categories": [
     "inbox-collaboration"
@@ -17,5 +17,6 @@
       "auth": "oauth",
       "transport": "streamable-http"
     }
-  }
+  },
+  "skills": "./skills"
 }
