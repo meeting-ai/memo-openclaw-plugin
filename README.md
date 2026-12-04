@@ -15,7 +15,6 @@ Once connected, ask OpenClaw to...
 - Summarize the decisions and action items from my last meeting
 - Create a slide based on our decision from yesterday's project standup meeting
 - Draft the follow-up email for my last client meeting, with decisions, owners and next steps
-- Give me a one-page visual note from yesterday's design review that I can share
 
 OpenClaw can only see the meeting notes that your Meeting.ai account can access. Sending the
 notetaker to an online meeting requires a subscription plan.
